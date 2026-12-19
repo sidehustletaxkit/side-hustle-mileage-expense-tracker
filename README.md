@@ -21,7 +21,7 @@ Built for DoorDash, Uber, Lyft, and Instacart drivers, Etsy sellers, freelancers
 ## Free resource & full kit
 
 - Free 1-Page Year-End Tax Countdown Checklist: https://sidehustletaxkit.gumroad.com/l/ddykht
-- Full 20-Page Printable Side Hustle Tax Prep Kit + Expanded Excel Tracker ($9): https://sidehustletaxkit.gumroad.com/l/side-hustle-tax-prep-kit
+- Full 20-Page Printable Side Hustle Tax Prep Kit + Expanded Excel Tracker ($5): https://sidehustletaxkit.gumroad.com/l/side-hustle-tax-prep-kit
 
 ## Disclaimer
 
